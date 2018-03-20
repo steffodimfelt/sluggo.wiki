@@ -1,6 +1,6 @@
 Sluggo Mark IV is built with CSS Grid-system instead. 
 
-A*  Pinterest-styled grid. Super-easy to use - just cut and paste the codes!
+* A Pinterest-styled grid. Super-easy to use - just cut and paste the codes!
 
 * Works everywhere.
 
