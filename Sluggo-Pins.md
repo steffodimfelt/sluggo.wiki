@@ -2,7 +2,7 @@ Welcome to the Sluggo!
 
 This is the only thing you need to know. You can find it at the end of the script:
 
-` sluggoPinsInput("#sluggoPins_target",".sluggo-source", [1,2,3,4,6], [0,400,600,800,1000], "1rem");
+` sluggoPinsInput("#sluggoPins_target",".sluggo-source", [1,2,3,4,6], [0,400,600,800,1000], "1rem");<BR>
       //#1 OUTPUT Tag
       //#2 INPUT Tag
       //#3 Columns, Array (Same amount of elements as #4)
