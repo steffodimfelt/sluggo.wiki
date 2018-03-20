@@ -8,8 +8,6 @@ Sluggo Pins Mark III is improved from ground up with these features:
 
 >   Embed your iframes as easy as an image. I did the painful job to get them right. 
 
-> Put your Pins into Pins. What about that!
-
 > Define padding between your pins. Every Target can have their own padding. - I'd Buy That For a Dollar! 
 
 >  Can be used to fill up the width of your browser window or just put it into your own custom columns. The responsive pins automatically adjust themselves to the Target size. 
